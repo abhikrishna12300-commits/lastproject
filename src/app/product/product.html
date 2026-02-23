@@ -1,0 +1,14 @@
+<div class="products-wrapper">
+  <h2>Products</h2>
+  <div class="products-grid">
+    @for (item of products; track item.id) {
+      <div class="product-item">
+        <img src="{{item.thumbnail}}" alt="{{item.title}}">
+        <h3>{{item.title}}</h3>
+        <p class="description">{{item.description}}</p>
+        <p class="price">₹{{item.price || '29,999'}}</p>
+        <a [routerLink]="['/singleview-list',item.id]">Goto</a>
+      </div>
+    }
+  </div>
+</div>
